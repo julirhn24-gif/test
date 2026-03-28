@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ура!</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        body {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            background: url('./завантаження (20).jpg') no-repeat center center/cover;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* 🎥 контейнер для відео / гіф */
+        .media {
+            margin-bottom: 20px;
+        }
+
+        .media video,
+        .media img {
+            width: 300px;
+            /* можна змінити */
+            height: auto;
+            max-height: 40vh;
+            /* обмеження по висоті */
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: 48px;
+            color: rgb(255, 100, 180);
+            text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 24px;
+            color: #fff;
+            text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.5);
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 15px 35px;
+            font-size: 20px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 30px;
+            font-family: 'Pacifico', cursive;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(135deg, #ff7eb3, #ff758c);
+            color: white;
+        }
+
+        .btn:hover {
+            transform: scale(1.1) rotate(-2deg);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 🎥 місце для відео / анімації -->
+    <div class="media">
+        
+        <video autoplay muted loop>
+            <source src="./CATS.mp4" type="video/mp4">
+        </video>
+        
+
+        <!-- або гіф -->
+        <!--
+        <img src="celebration.gif" alt="animation">
+        -->
+    </div>
+
+    <h1>УРААААА 💖💖💖</h1>
+    <p>Знала , що ти погодишся <3 </p>
+
+    <!-- якщо треба кнопка, наприклад повернутись або ще щось -->
+    <!-- <button class="btn" onclick="window.location.href='index.html'">Повернутися</button> -->
+
+</body>
+
+</html>
